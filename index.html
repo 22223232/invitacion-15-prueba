@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mis XV - Valentina</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="site">
+    <section class="hero card reveal">
+      <p class="eyebrow">MIS XV</p>
+      <h1 id="displayName">Valentina</h1>
+      <p class="tagline" id="tagline">Te invito a compartir una noche inolvidable</p>
+      <img src="assets/hero.jpg" alt="Foto principal de la homenajeada" class="hero-image">
+      <p class="script-text" id="mainMessage">Hay momentos que se sueñan toda la vida. Me haría muy feliz compartir este día con vos.</p>
+      <div class="countdown" id="countdown">
+        <div><span id="days">--</span><small>DÍAS</small></div>
+        <div><span id="hours">--</span><small>HORAS</small></div>
+        <div><span id="minutes">--</span><small>MINUTOS</small></div>
+        <div><span id="seconds">--</span><small>SEGUNDOS</small></div>
+      </div>
+    </section>
+
+    <section class="details-grid">
+      <article class="card reveal">
+        <p class="eyebrow">CUÁNDO</p>
+        <h3 id="eventDateText">20 de septiembre de 2026</h3>
+        <p class="big-line" id="eventTimeText">20:30 hs</p>
+      </article>
+
+      <article class="card reveal">
+        <p class="eyebrow">DÓNDE</p>
+        <h3 id="venueName">Salón Bella Vista</h3>
+        <p id="venueAddress">Av. del Encuentro 1234, Buenos Aires</p>
+        <a class="btn" id="mapsLink" href="https://maps.google.com/?q=Av.%20del%20Encuentro%201234%20Buenos%20Aires" target="_blank" rel="noopener">CÓMO LLEGAR</a>
+      </article>
+    </section>
+
+    <section class="gallery reveal">
+      <img src="assets/gallery1.jpg" alt="Foto 1">
+      <img src="assets/gallery2.jpg" alt="Foto 2">
+      <img src="assets/gallery3.jpg" alt="Foto 3">
+    </section>
+
+    <section class="card reveal center">
+      <p class="eyebrow">DRESS CODE</p>
+      <h3 id="dressCode">Elegante</h3>
+      <p id="colorsAvoid">Evitar color rojo y blanco</p>
+    </section>
+
+    <section class="card reveal center gifts">
+      <p class="eyebrow">REGALOS</p>
+      <p>Tu presencia es lo más importante. Pero si deseás hacerme un presente, podés hacerlo en esta cuenta:</p>
+      <div class="gift-box">
+        <p><strong>Alias:</strong> <span id="giftAlias">valen.xv.regalo</span></p>
+        <button class="btn btn-small" id="copyAliasBtn" type="button">COPIAR ALIAS</button>
+        <p><strong>Titular:</strong> <span id="giftOwner">Valentina Pérez</span></p>
+      </div>
+      <p class="copy-result" id="copyResult"></p>
+    </section>
+
+    <section class="card reveal center">
+      <p class="eyebrow">CONFIRMÁ TU ASISTENCIA</p>
+      <p id="rsvpDeadline">Antes del 5 de septiembre de 2026</p>
+      <a class="btn btn-primary" id="whatsappLink" href="https://wa.me/5491100000000?text=Hola%20Valentina%2C%20confirmo%20mi%20asistencia%20a%20tus%2015" target="_blank" rel="noopener">VOY A ASISTIR</a>
+    </section>
+
+    <footer class="footer reveal">
+      <p>Te espero para compartir una noche mágica ✨</p>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
